@@ -1,0 +1,77 @@
+{
+  "timestamp": "2025-10-07T14:41:30.772377",
+  "total_tests": 8,
+  "passed_tests": 6,
+  "failed_tests": 2,
+  "success_rate": 75.0,
+  "test_details": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200",
+      "endpoint": "auth/register",
+      "timestamp": "2025-10-07T14:40:02.434424"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200",
+      "endpoint": "auth/login",
+      "timestamp": "2025-10-07T14:40:02.695032"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200",
+      "endpoint": "auth/me",
+      "timestamp": "2025-10-07T14:40:02.727618"
+    },
+    {
+      "test": "Chat with Sales Agent",
+      "success": true,
+      "details": "Status: 200",
+      "endpoint": "chat",
+      "timestamp": "2025-10-07T14:40:15.908464"
+    },
+    {
+      "test": "Chat with Verification Agent",
+      "success": false,
+      "details": "Request timeout (30s)",
+      "endpoint": "chat",
+      "timestamp": "2025-10-07T14:40:47.988588"
+    },
+    {
+      "test": "Get Chat History",
+      "success": true,
+      "details": "Status: 200",
+      "endpoint": "chat/history",
+      "timestamp": "2025-10-07T14:40:48.442559"
+    },
+    {
+      "test": "Get Loan Application",
+      "success": false,
+      "details": "Request timeout (30s)",
+      "endpoint": "loan/application",
+      "timestamp": "2025-10-07T14:41:18.500334"
+    },
+    {
+      "test": "File Upload",
+      "success": true,
+      "details": "Status: 200",
+      "endpoint": "upload/document",
+      "timestamp": "2025-10-07T14:41:30.771759"
+    }
+  ],
+  "failed_test_details": [
+    {
+      "test": "Chat with Verification Agent",
+      "endpoint": "chat",
+      "error": "Request timeout (30s)"
+    },
+    {
+      "test": "Get Loan Application",
+      "endpoint": "loan/application",
+      "error": "Request timeout (30s)"
+    }
+  ]
+}
